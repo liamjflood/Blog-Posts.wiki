@@ -1,0 +1,1 @@
+I like to explain the process of the design thinking by re-telling the first encounter I had with it.
