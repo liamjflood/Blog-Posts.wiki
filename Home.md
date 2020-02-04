@@ -9,4 +9,5 @@ Or some other random place.
 
 # Topics
 [[Design Thinking]]
+
 [[Pay What You Want]]
