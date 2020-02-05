@@ -8,12 +8,19 @@ This is where all the ramblings get put. If one of them actually makes it out of
 Or some other random place. 
 
 # Topics
-[[Design Thinking]]
-
-[[Pay What You Want]]
-
-[[Black Swans]]
-
+## Human Capital
+[[7 Practices Of Successful Organisations]]
 [[Intercultural Management]]
 
-[[7 Practices Of Successful Organisations]]
+## Innovation
+[[Design Thinking]]
+
+## Strategy
+
+
+## Business Models
+[[Pay What You Want]]
+
+## Book Related Essays
+[[Black Swans]]
+
