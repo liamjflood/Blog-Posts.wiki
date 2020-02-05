@@ -27,3 +27,5 @@ With this information we developed a point of view which we solved for.
 The point is that if we had solved the first problem statement we would not have had a worthwhile product. Only by working through the steps in the diagram above were we able to understand exactly what our target group wanted and then develop a product for them.
 
 So in short, reject the initial problem statement; find out who can tell you what the real issue is and then solve for that.
+
+![](https://miro.medium.com/max/3780/1*8Y0GWaejio8GmCgCH0N3dw@2x.jpeg)
