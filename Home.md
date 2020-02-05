@@ -1,4 +1,4 @@
-# Welcome to the Blog Wiki!
+# Welcome to the raw blog
 This is where all the ramblings get put. If one of them actually makes it out of here you might find it on:
 
 [LinkedIn](https://www.linkedin.com/company/phoenix-innovations-io)
