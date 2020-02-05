@@ -29,3 +29,8 @@ The point is that if we had solved the first problem statement we would not have
 So in short, reject the initial problem statement; find out who can tell you what the real issue is and then solve for that.
 
 ![](https://miro.medium.com/max/3780/1*8Y0GWaejio8GmCgCH0N3dw@2x.jpeg)
+
+# Resources:
+[Design Thinking For Social Innovation](http://siteresources.worldbank.org/WBI/Resources/213798-1278955272198/Design_Thinking_for_SocialInnovation2.pdf)
+
+[Design Thinking Bootleg from d.school Standford](https://dschool.stanford.edu/resources/design-thinking-bootleg)
